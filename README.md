@@ -108,7 +108,7 @@ ORDER BY hydrants_per_km2 DESC;
 
 ## Findings
 
-- Top 5 neighborhoods by hydrant density (per km²):
+### Top 5 neighborhoods by hydrant density (per km²):
                 ntaname	                                    boroname	    hydrant_count	   area_km2	 hydrants_per_km2
   1.            Gramercy	                                Manhattan	        269	            0.7	        384.7
   2. SoHo-Little Italy-Hudson Square	                    Manhattan	        432	            1.2	        360.0
@@ -116,7 +116,7 @@ ORDER BY hydrants_per_km2 DESC;
   4. West Village	                                        Manhattan	        447	            1.34	      333.7
   5. Financial District-Battery Park City	                Manhattan	        570	            1.79	      319.1
 
-- Bottom 5 neighborhoods (least coverage):
+### Bottom 5 neighborhoods (least coverage):
                   ntaname	                                  boroname	    hydrant_count	   area_km2	 hydrants_per_km2
   1. Mariner's Harbor-Arlington-Graniteville	             Staten Island	    683	            8.3	      82.2
   2. Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights	 Staten Island	    1282	          17.31	    74.1

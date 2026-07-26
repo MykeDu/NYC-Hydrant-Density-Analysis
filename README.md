@@ -144,8 +144,15 @@ jupyter lab analysis.ipynb
 
 ## What I learned
 
-[Two or three sentences. Be specific about which step was harder than
-expected and what you'd do differently. Do not skip this section.]
+It's not about SQL vs Python. One is not better than the other.  
+
+The SQL is where the data logic lives.  It's a query Language that you ask direct questions and you get a direct answer back. The great part about SQL is you can ask many different questions or you can add really complex logic into one query and make it very efficient.  The other big advantage is that it's portable across many different tools.
+
+
+Python becomes the thing that executes the process.  It allows you to load data, transform it, visualize it, export it.  It can do a lot of different things.  It's an orchestration language.
+
+Use SQL when you need to retrieve, filter, or aggregate structured data already stored in a relational database, especially for quick, set-based operations like joins and aggregations. Use Python when you need to clean, transform, analyze, visualize, or model data after it's been extracted from a database.
+
 
 ## Stack
 

@@ -108,17 +108,17 @@ ORDER BY hydrants_per_km2 DESC;
                 ntaname	                                    boroname	    hydrant_count	   area_km2	 hydrants_per_km2
   1.            Gramercy	                                Manhattan	        269	            0.7	        384.7
   2. SoHo-Little Italy-Hudson Square	                    Manhattan	        432	            1.2	        360.0
-  3. Tribeca-Civic Center	                                Manhattan	        433	            1.26	    343.2
-  4. West Village	                                        Manhattan	        447	            1.34	    333.7
-  5. Financial District-Battery Park City	                Manhattan	        570	            1.79	    319.1
+  3. Tribeca-Civic Center	                                Manhattan	        433	            1.26	      343.2
+  4. West Village	                                        Manhattan	        447	            1.34	      333.7
+  5. Financial District-Battery Park City	                Manhattan	        570	            1.79	      319.1
 
 - Bottom 5 neighborhoods (least coverage):
                   ntaname	                                  boroname	    hydrant_count	   area_km2	 hydrants_per_km2
-  1. Mariner's Harbor-Arlington-Graniteville	            Staten Island	    683	            8.3	      82.2
-  2. Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights	Staten Island	    1282	        17.31	  74.1
+  1. Mariner's Harbor-Arlington-Graniteville	             Staten Island	    683	            8.3	      82.2
+  2. Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights	 Staten Island	    1282	          17.31	    74.1
   3. Co-op City	                                          	Bronx	            181	            2.7	      67.1
-  4. Tottenville-Charleston	                              	Staten Island	    745	            11.78	  63.3
-  5. New Springville-Willowbrook-Bulls Head-Travis	      	Staten Island	    1111	        19.45	  57.1
+  4. Tottenville-Charleston	                              	Staten Island	    745	            11.78	    63.3
+  5. New Springville-Willowbrook-Bulls Head-Travis	      	Staten Island	    1111	          19.45	    57.1
 
 - Median neighborhood has X.X hydrants per km².
 - Y% of every neighborhood is within 100m of a hydrant.

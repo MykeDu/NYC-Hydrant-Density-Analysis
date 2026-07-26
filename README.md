@@ -110,7 +110,7 @@ ORDER BY hydrants_per_km2 DESC;
 
 ### Top 5 neighborhoods by hydrant density (per km²):
                 ntaname	                                    boroname	    hydrant_count	   area_km2	 hydrants_per_km2
-  1.            Gramercy	                                Manhattan	        269	            0.7	        384.7
+  1. Gramercy	                                            Manhattan	        269	            0.7	        384.7
   2. SoHo-Little Italy-Hudson Square	                    Manhattan	        432	            1.2	        360.0
   3. Tribeca-Civic Center	                                Manhattan	        433	            1.26	      343.2
   4. West Village	                                        Manhattan	        447	            1.34	      333.7

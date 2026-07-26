@@ -1,5 +1,5 @@
 # Raw data: do not commit. Pipeline regenerates it.
-data/raw/
+# data/raw/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/

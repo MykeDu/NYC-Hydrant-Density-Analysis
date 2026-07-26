@@ -65,6 +65,7 @@ JOIN nyc_hydrants h
 -- with zero hydrants still appear in the result with a count of 0, rather
 -- than disappearing silently.
 -- ============================================================================
+```
 SELECT n.ntaname, n.boroname,
        COUNT(h.gid) AS hydrant_count
 FROM nyc_neighborhoods n
@@ -74,6 +75,8 @@ WHERE n.ntatype = '0'          -- '0' = residential neighborhood, excludes parks
 GROUP BY n.ntaname, n.boroname
 ORDER BY hydrant_count DESC;
 -- Expected: ~195 residential neighborhoods, sorted by raw hydrant count
+
+```
 
 -- ============================================================================
 -- QUERY 4 — NORMALIZE (headline result)
@@ -85,6 +88,7 @@ ORDER BY hydrant_count DESC;
 -- ROUND() requires ::numeric — PostGIS math functions return double
 -- precision by default, which ROUND() will reject without the cast.
 -- ============================================================================
+```
 SELECT n.ntaname, n.boroname,
        COUNT(h.gid) AS hydrant_count,
        ROUND((ST_Area(n.wkb_geometry::geography) / 1000000)::numeric, 2)
@@ -100,7 +104,7 @@ WHERE n.ntatype = '0'
 GROUP BY n.ntaname, n.boroname, n.wkb_geometry
 ORDER BY hydrants_per_km2 DESC;
 -- This is the headline result — save top 5 / bottom 5 for the README
-
+```
 
 ## Findings
 

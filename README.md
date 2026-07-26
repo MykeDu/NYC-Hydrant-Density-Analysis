@@ -128,6 +128,7 @@ ORDER BY hydrants_per_km2 DESC;
 - Y% of every neighborhood is within 100m of a hydrant.
 
 [Screenshot of the choropleth here]
+![Chloropleth Image](images/density_choropleth.png)
 
 ## How to run it
 
